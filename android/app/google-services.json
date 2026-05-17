@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "742429458450",
+    "project_id": "contacts-app-73af8",
+    "storage_bucket": "contacts-app-73af8.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:742429458450:android:c7fdc4bcd7cddcca3e98cb",
+        "android_client_info": {
+          "package_name": "com.example.contacts_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "742429458450-snqq0st5s2265cdi13fj42rfd1c5g919.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDi0P7ezytMk-vtROy98tefng51BjgAWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "742429458450-snqq0st5s2265cdi13fj42rfd1c5g919.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
